@@ -4,25 +4,25 @@ Suite: stable
 Codename: stable
 Architectures: amd64 arm64
 Components: main
-Description: Linda + Aurora Social
-Date: Sat, 19 Dec 2026 20:29:31 GMT
+Description: Linda packages via GitHub LFS
+Date: Sat, 19 Dec 2026 21:36:30 GMT
 MD5Sum:
- c0b3f87fa4ce588ce23cd6b731cd1719             2296 main/binary-amd64/Packages
- ef31f0537d009c471a24e9b637734837             1031 main/binary-amd64/Packages.gz
- 8450bfd6553cc36fbc2970fbba2d5b27             1589 main/binary-arm64/Packages
- 597563281941ed7ad0734d341126cc80              762 main/binary-arm64/Packages.gz
+ cc141e2e76675b0a2afc9decb36d5bae             2530 main/binary-amd64/Packages
+ 443368d8441780de8db24311045c1336             1065 main/binary-amd64/Packages.gz
+ 1b818926cb69de439650910401a6c9d8             1745 main/binary-arm64/Packages
+ 03f7bd00ab7e157a2166e6e254f01e0b              800 main/binary-arm64/Packages.gz
 SHA1:
- e755b12393404fe8bb4e13eb05a753ec31e44143             2296 main/binary-amd64/Packages
- 94f74c0686c105ebbc382e060415da7ec8150c67             1031 main/binary-amd64/Packages.gz
- 7c5d53480883bc96806acf39c96382f2059cbdc6             1589 main/binary-arm64/Packages
- c58a44f099424ffc042aa344a0667fb31c8569d2              762 main/binary-arm64/Packages.gz
+ 742989d906919e378ffbf2cfd41bdd3ee844aaf1             2530 main/binary-amd64/Packages
+ 2e698d7d2bf81e2e350c2706ec6e9437f0f86bf7             1065 main/binary-amd64/Packages.gz
+ a6684de8fcfec2a82d65a0980fabab2239aad245             1745 main/binary-arm64/Packages
+ 7d6f7438c157ea8e220ac03cb9ab36f8bb4a757d              800 main/binary-arm64/Packages.gz
 SHA256:
- 3e1ebbdc0ef368f43c78f1c0d0322644d34361697b0fa6c4f0691cb0ca7369a4             2296 main/binary-amd64/Packages
- 6b77e96a3fe2b621368efdbff55a6588527fbea359eb8f1121bf4500d41c422d             1031 main/binary-amd64/Packages.gz
- ca598b708080045b814aa93ff04ddf58dbbeb29f32f3c0fc9806905a4cebc48c             1589 main/binary-arm64/Packages
- d5a36cfd2d0c8e176a671254550c16a5710478f095d9396bcbc9e580640e62a6              762 main/binary-arm64/Packages.gz
+ 1c037f932bd5023b8b6a67e7c31e4fd027ec3768d8df78f9d44651a90af32517             2530 main/binary-amd64/Packages
+ a725915b9d4459c4138cc3dd78362db3a01385a4a78bdadb4f7aba20379d5771             1065 main/binary-amd64/Packages.gz
+ 46a8c82a6f0a83f76a4797dca77907d220d21d0fbdbc1c85fba0b07a440f2bcf             1745 main/binary-arm64/Packages
+ e6b70a9f62cbc9ae036ce81d53a20c7d7dfef14a6a465080bdfbfbabdc07545e              800 main/binary-arm64/Packages.gz
 SHA512:
- 936456a558a5cc591b34a371806be5f9cdb7f8b1efee5167d76fa2875e1f509fd889374a3031ed0c1822447994a5275652b55215302b2d0dfb683084af5f4628             2296 main/binary-amd64/Packages
- 5eaddbaeaf1ae4da6b0588ca921b2af30377cba0285d5400999a1681f67e6486dc9d281f0592a7394bb7fe2697f1452412b8e09563c324076e5242cb5326219a             1031 main/binary-amd64/Packages.gz
- 98fb955591a29c18a1cb6f1d5b2ff552379fcdab2f2a7583db03f1ec00218077e47e29d00e4242d605a0e0e49136daa1c5293db5cc3f91b28c4eb69607445f59             1589 main/binary-arm64/Packages
- d961eef8f187a799cc675369902c6e435f58bd3aa048a0fe071341338dcd58650e95ae8dbbe9f7ebf51f21be6690e456e9d4ff77e8f0556ba56ef1faa13582b7              762 main/binary-arm64/Packages.gz
+ 537aba90ad3e3f2b8914420553e22abb150f0b428b311040a8a9a4788fa9aa091715f7613fc3cfe7f077b93ad15b45aa0b6ca2b8ec15049817a7ea81c1216469             2530 main/binary-amd64/Packages
+ 7e0841c7ac7b927965c55e0533c368ef20fd8704c5bdd4cc92cdf49f8d1d0cf3188c0a038ecd472c926ed0182aae42d2c32346e83e8346054bdf34ce5765c0ce             1065 main/binary-amd64/Packages.gz
+ c5f5fe5074c01409a66fa9bad390d748777d19ed05222ee970d148dcb6064b9409a435ae47105c19e4028e289a5cb7a97525ccf53bdc2cacbb62a1f280895e21             1745 main/binary-arm64/Packages
+ 7e64c08fec376e71640fb55b1c6c7f3b4fed86d71785af832432aeb680201e9bf8d1510c8183aaa2c36416ded9118e2663b1eb3d8ed71d95649ffb4dd5d8706d              800 main/binary-arm64/Packages.gz

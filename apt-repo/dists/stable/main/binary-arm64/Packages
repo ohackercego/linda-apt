@@ -7,7 +7,7 @@ Depends: python3 (>= 3.13), python3-configobj, python3-cryptography, python3-cff
 Section: accessibility
 Priority: optional
 Homepage: https://github.com/getlinda/linda
-Filename: pool/main/l/linda/stable_linda_arm64.deb
+Filename: https://media.githubusercontent.com/media/ohackercego/linda-apt/main/apt-repo/pool/main/l/linda/stable_linda_arm64.deb
 Size: 27603300
 MD5sum: 3a4ae2ab3194f273ede446b3e2ecfc5e
 SHA256: a66cd867e638fcedf57747215adc26360837a99abf2cb7f0357a8534fed410c4
@@ -22,7 +22,7 @@ Depends: python3 (>= 3.13),python3-numpy,python3-pil,python3-six, python3-xkbcom
 Section: accessibility
 Priority: optional
 Homepage: https://github.com/getlinda/linda
-Filename: pool/main/l/linda/stable_linda-python_arm64.deb
+Filename: https://media.githubusercontent.com/media/ohackercego/linda-apt/main/apt-repo/pool/main/l/linda/stable_linda-python_arm64.deb
 Size: 81512188
 MD5sum: ee7b23b07d3a2644a157988d70f28b45
 SHA256: d61baa3c4b36bae981909f13c546cb20d8214cd5d9b135d0903ee3ed43f1ae23

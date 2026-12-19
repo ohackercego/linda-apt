@@ -7,7 +7,7 @@ Depends: linda-python (>= 4.3.2), liblouis-data, unicode-cldr-core, libespeak-ng
 Section: accessibility
 Priority: optional
 Homepage: https://github.com/getlinda/linda
-Filename: pool/main/l/linda/bookworm_linda_amd64.deb
+Filename: https://media.githubusercontent.com/media/ohackercego/linda-apt/main/apt-repo/pool/main/l/linda/bookworm_linda_amd64.deb
 Size: 28115772
 MD5sum: 293ed9ca519a46daab261ec9639bdda6
 SHA256: a17d6217ee5457247d999c2d947d3281e731b25c858ac99dd14b81d2de56f4fe
@@ -22,7 +22,7 @@ Depends: libgirepository-1.0-1,gir1.2-glib-2.0,gir1.2-atspi-2.0,gir1.2-gtk-3.0
 Section: accessibility
 Priority: optional
 Homepage: https://github.com/getlinda/linda
-Filename: pool/main/l/linda/bookworm_linda-python_amd64.deb
+Filename: https://media.githubusercontent.com/media/ohackercego/linda-apt/main/apt-repo/pool/main/l/linda/bookworm_linda-python_amd64.deb
 Size: 174868628
 MD5sum: 8389d4a22aeaf326abf83f8de9fceeb2
 SHA256: c2af5d08fc27f16f9a068bded3eacb8ca10a8bcdb33447fa6547b6e0c2e9a332

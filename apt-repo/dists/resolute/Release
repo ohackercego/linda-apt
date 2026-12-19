@@ -4,17 +4,17 @@ Suite: resolute
 Codename: resolute
 Architectures: amd64
 Components: main
-Description: Linda + Aurora Social
-Date: Sat, 19 Dec 2026 20:29:31 GMT
+Description: Linda packages via GitHub LFS
+Date: Sat, 19 Dec 2026 21:36:30 GMT
 MD5Sum:
- 508bda9b4c1127da4b4ef985d7921c74             2235 main/binary-amd64/Packages
- e4354a6820a27bb3e9f9bb271fa209fa             1035 main/binary-amd64/Packages.gz
+ 50a5d49d26c2d70ee24b8ff150603c1e             2469 main/binary-amd64/Packages
+ fd28a8ef312786feb5a1e18fc52e1639             1069 main/binary-amd64/Packages.gz
 SHA1:
- 7671316084823fb931b765d7d45ac92cf5da31d6             2235 main/binary-amd64/Packages
- e60f8b8c3b660076eaa95463929c1a4a4dc92c76             1035 main/binary-amd64/Packages.gz
+ 76aae352601fc02e35754b0cd814463d5c8aac2e             2469 main/binary-amd64/Packages
+ 1e7175eacebd1bddae2dab0b9d6177a9769552c6             1069 main/binary-amd64/Packages.gz
 SHA256:
- f8dd215c815a213adab55dad012e370c3de8f9c8299ccc3d168e6f8f7f22d071             2235 main/binary-amd64/Packages
- 32a3a90b33d2924813284af29811af93316e14c56655430b7a41ce5e0d18637a             1035 main/binary-amd64/Packages.gz
+ 49b5010e973c449cfceccb0dfd1bb90f0e5e52ced0dcf39082dcd0a10478db37             2469 main/binary-amd64/Packages
+ 5dc64d0afab4f5da813fcf4dca2c62fb45babd8126ac33cb7c3d075a3cfd098f             1069 main/binary-amd64/Packages.gz
 SHA512:
- 59b8ab5891ee8f0dfec9b65481a6b8c2338e05ba957e75df35fce4b46e2b19603f86b994343d3f0f33cddcdaa9d0de02be39fe1238076dd12c6360177fce43e8             2235 main/binary-amd64/Packages
- 1c730c1374c1f4070c0ee7828b41f132214809414e24a54aa409fb7a11f585f925409435f791d8b19254d07d74b446840539bb40e9b8ce51cbf991023eeb276e             1035 main/binary-amd64/Packages.gz
+ aa5d52b63da23ecbb4199438192144933a526d25b39662f79597cac657eaacdc480a86aa43d2c6e0303edeff1205d9e60b60b40dbee65c2a41f566d026125b53             2469 main/binary-amd64/Packages
+ 9b769b4ad98b4c8abd20eea67d845aa660edeaaed87a18393de6df51946d1c0277ccb9f2d9a09d64a1648a62a90d396134420f634d1d00389fc351c9feec42d4             1069 main/binary-amd64/Packages.gz

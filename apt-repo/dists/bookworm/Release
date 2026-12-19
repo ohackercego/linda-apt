@@ -4,17 +4,17 @@ Suite: bookworm
 Codename: bookworm
 Architectures: amd64
 Components: main
-Description: Linda packages
-Date: Sat, 19 Dec 2026 21:06:11 GMT
+Description: Linda packages via GitHub LFS
+Date: Sat, 19 Dec 2026 21:36:30 GMT
 MD5Sum:
- c3c2fec9e43432b64966f3f25e7e05bd             1267 main/binary-amd64/Packages
- 57a3d03949d2573d59eac6ba701e5052              653 main/binary-amd64/Packages.gz
+ 6d854bd2ac2b3f3653fdecc69e3d6d80             1423 main/binary-amd64/Packages
+ 09423c7e1134732f1a1b74b8aca7ccde              688 main/binary-amd64/Packages.gz
 SHA1:
- 345ecb2025265c3d55761c0f460acd3a2eef61e7             1267 main/binary-amd64/Packages
- 69852d9bcbc4af6e8ae15912799fd37dcd34b7a1              653 main/binary-amd64/Packages.gz
+ 20a6ed82c7c388a4c81bad438210371fa7659c93             1423 main/binary-amd64/Packages
+ 7c8d740c3c99a7c8b95d8b6f53dc525c85a07391              688 main/binary-amd64/Packages.gz
 SHA256:
- e47a9469409c3dea5b729fe70524747819732c9d75262c74bf8eb194f58970a7             1267 main/binary-amd64/Packages
- 3f5d343163828e71b920180bd52e982b62c3940bbb0172e75ea71495d8cf7c35              653 main/binary-amd64/Packages.gz
+ caab963bbf2e3b10bd678c7ea9aea92ec47b6cd665c365a60ca5f1be97d64b0d             1423 main/binary-amd64/Packages
+ 53ed98e887ca477ee5f9099435390a4a4e690343d733debfea00be6bd5a5bbf3              688 main/binary-amd64/Packages.gz
 SHA512:
- 612c961ed6b54de7d23905c19846acd8c9940cea9eda25f68931c08078f185ce8f8f7a64d86a38fe1ed8429448d177b7e3635f2d916826c6a000b3d5b0579abb             1267 main/binary-amd64/Packages
- 55a8b2b6f84347649a0b6d6ce8f24028fef05cc9db31151c74994055cf53a224a3d33d4de266e72fa983173b5a241bcdad046abdeb8b1c6cc63ff8a65eb126e2              653 main/binary-amd64/Packages.gz
+ c12f1faa7100f60954c47d786d4c5fb5ddc3f8386d0d011c10d3b9103d85143b7d3090abbc17b95b59d52cebc1557a2087be8aa80819ee043c1b87f1050f7ba6             1423 main/binary-amd64/Packages
+ afd29912206b9ed76c4511ddb18965c34c403f8af071fed87e4e88923945746e40eb51f81a350a8046c7600927b7545974c3b65d18f68375fe531ce9613aea1a              688 main/binary-amd64/Packages.gz
