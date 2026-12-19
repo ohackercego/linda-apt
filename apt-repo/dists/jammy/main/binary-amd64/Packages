@@ -8,9 +8,9 @@ Section: accessibility
 Priority: optional
 Homepage
 Filename: pool/main/l/linda/jammy_linda-python-runtime.deb
-Size: 88799032
-MD5sum: 8d195826cca97586f631e70993d383ca
-SHA256: 3dd5325cdd71a47b5182131f1c226145b1ed4b2885b9e9194d9bcb78d9344e74
+Size: 88806592
+MD5sum: 194ea766df6cff608f46196024e1e94c
+SHA256: e05a250d7ec2c0b4662cf41ed1aee63ef56690166ec96ff415caf6d89276e46a
 Description: Private Python modules for Linda (runtime)
 
 Package: linda-python-wx
@@ -23,9 +23,9 @@ Section: accessibility
 Priority: optional
 Homepage
 Filename: pool/main/l/linda/jammy_linda-python-wx.deb
-Size: 85495268
-MD5sum: e66b4609f0813f6a05500e2d90f034f0
-SHA256: a760da7cabd464220dfa40c53a1fdf97a465ecdfa06253b87c270f4cd46924d6
+Size: 85495972
+MD5sum: 4da470d2a6b5f244ae3b764fd5469dd2
+SHA256: fb96b2cba330ac1f40eae58cc237559822a7bceb224e147be54b1725b7dde309
 Description: Private Python modules for Linda (wx)
 
 Package: linda
@@ -42,4 +42,3 @@ Size: 29313464
 MD5sum: 88df2a264ce0d3b041ccba18102b7a0d
 SHA256: 8f59e1ec4a649acfff1a0452a71163c12a9ccd669bcaf43a39e3c5c36c06941b
 Description: Linux screen reader based on NVDA. Linda reads the Linux desktop with speech and braille.
-
