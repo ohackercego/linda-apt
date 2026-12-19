@@ -1,0 +1,20 @@
+Origin: ohackercego
+Label: Linda
+Suite: kali
+Codename: kali
+Architectures: amd64
+Components: main
+Description: Linda packages
+Date: Sat, 19 Dec 2026 23:07:05 GMT
+MD5Sum:
+ 3a238f765c2d29ffec8fa95d506afc8e             1554 main/binary-amd64/Packages
+ d4a4c0b06d76668b958a149c9af9dcbd              750 main/binary-amd64/Packages.gz
+SHA1:
+ 8befbec7c973081a4f00b11a40445c43e1e62a5d             1554 main/binary-amd64/Packages
+ 05c66223f207ba0b904ef093482deeb0e0e89556              750 main/binary-amd64/Packages.gz
+SHA256:
+ ba751fafa848bd4a2f5b3983147f6eff709264d811a8f37698f0e7743d6d2e31             1554 main/binary-amd64/Packages
+ ff5902c3f7d21d02ca7164144ed6578d92e06671c4126851ea62b01a388a54ee              750 main/binary-amd64/Packages.gz
+SHA512:
+ bcf150491bfe20ab140c5c4b888202bedd027482caa026e2643a302bc4bea3ed4ab90c84114b78aaaac216beca714670dfb3b5bd85538bc0690f6ca07c97b3cd             1554 main/binary-amd64/Packages
+ c963384503a56cd1da1fd5c41087397197da9f4a46569cbbf5063d2d4821ed5d62da56299905d1da7a741f358b9c3618bbb4720c7089998a4d64f8f7955f5130              750 main/binary-amd64/Packages.gz

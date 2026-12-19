@@ -4,17 +4,17 @@ Suite: bookworm
 Codename: bookworm
 Architectures: amd64
 Components: main
-Description: Linda packages via GitHub LFS
-Date: Sat, 19 Dec 2026 21:38:06 GMT
+Description: Linda packages
+Date: Sat, 19 Dec 2026 23:07:06 GMT
 MD5Sum:
- c3c2fec9e43432b64966f3f25e7e05bd             1267 main/binary-amd64/Packages
- 49a2682f5088207f16bb30caad00ff92              653 main/binary-amd64/Packages.gz
+ 1e8a2ddfa0520b8117629f43e20bda5b             1602 main/binary-amd64/Packages
+ 13b783a93041cbc9f7b9317e84627d4d              697 main/binary-amd64/Packages.gz
 SHA1:
- 345ecb2025265c3d55761c0f460acd3a2eef61e7             1267 main/binary-amd64/Packages
- 22691527a358b27700a4e9af730f8eb2f5235a79              653 main/binary-amd64/Packages.gz
+ 8366434b78ed66db77114ad1f191b640f80f2cc7             1602 main/binary-amd64/Packages
+ 04eda016d530be4760896b46cbb1ae7e2827c217              697 main/binary-amd64/Packages.gz
 SHA256:
- e47a9469409c3dea5b729fe70524747819732c9d75262c74bf8eb194f58970a7             1267 main/binary-amd64/Packages
- c952b63547820f1dab9dfecd5318dc67783962f6a92c0c47ade213ef3d3193ab              653 main/binary-amd64/Packages.gz
+ 05130b0af408fe68c00d587e6ce89e3d4352c5d7c20fdf6cecc5a03bf0de9c85             1602 main/binary-amd64/Packages
+ 075f25646df59c7f9dfac4dcc1a896084a9a6155b0e0f16df1737fa697f4d65d              697 main/binary-amd64/Packages.gz
 SHA512:
- 612c961ed6b54de7d23905c19846acd8c9940cea9eda25f68931c08078f185ce8f8f7a64d86a38fe1ed8429448d177b7e3635f2d916826c6a000b3d5b0579abb             1267 main/binary-amd64/Packages
- cc1335f980ed6cdde6c90b00809e1d5c7cb82eeaf7c2f7c80ac6ee8185d94f1425cba5c3104af19ebfa2c16d14d91e43993a042c09df09b80f26e903f0ab7ede              653 main/binary-amd64/Packages.gz
+ e7ef997e40540d929ae4c6ea0bd4374576871b8b2e7c683496505db0226a45768f408ebe1b6030ffdd97be8c4d47147fa609f4e423c14554f80866950e321270             1602 main/binary-amd64/Packages
+ d9cf9f146489160539ec26ff6825c819bd50ec3852362d916a8baeb1c00711361cae50246ec2b3edc02ab960bbf97240dfd41813c8df5cbd0a64e195c114bfc0              697 main/binary-amd64/Packages.gz

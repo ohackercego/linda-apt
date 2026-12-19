@@ -4,17 +4,17 @@ Suite: resolute
 Codename: resolute
 Architectures: amd64
 Components: main
-Description: Linda packages via GitHub LFS
-Date: Sat, 19 Dec 2026 21:38:06 GMT
+Description: Linda packages
+Date: Sat, 19 Dec 2026 23:07:04 GMT
 MD5Sum:
- 508bda9b4c1127da4b4ef985d7921c74             2235 main/binary-amd64/Packages
- 473c9d2872a63cf8426037f700a993ae             1035 main/binary-amd64/Packages.gz
+ 985d24dd9fec7b1a697def68b9221995             1562 main/binary-amd64/Packages
+ 6970c7953a1b377160036eb10c720512              753 main/binary-amd64/Packages.gz
 SHA1:
- 7671316084823fb931b765d7d45ac92cf5da31d6             2235 main/binary-amd64/Packages
- a71e7ee7437d8ba5f5768797351b6f53000210eb             1035 main/binary-amd64/Packages.gz
+ dd9ab5a71f9902cc3668dd725bf626e9e377d9d9             1562 main/binary-amd64/Packages
+ 71f2559471f3e53f10588334a91e383d1963e812              753 main/binary-amd64/Packages.gz
 SHA256:
- f8dd215c815a213adab55dad012e370c3de8f9c8299ccc3d168e6f8f7f22d071             2235 main/binary-amd64/Packages
- 6450253eabc4cd64b33259948645855ade5bb2f89a4f016f2b0c7eb49068e6da             1035 main/binary-amd64/Packages.gz
+ 342c16b0c92ffccc5c41658289fc1c5dfa9f6dd7f007bc8f2d68226ecd116a50             1562 main/binary-amd64/Packages
+ 73f05cb3de7c348af9b07ec8cdfe2e02423a9d11b6052e410497cd6804644af5              753 main/binary-amd64/Packages.gz
 SHA512:
- 59b8ab5891ee8f0dfec9b65481a6b8c2338e05ba957e75df35fce4b46e2b19603f86b994343d3f0f33cddcdaa9d0de02be39fe1238076dd12c6360177fce43e8             2235 main/binary-amd64/Packages
- 24fd889aa0efbc7a24afc51ae0cdf14345d3a28435fda28c772e3f01fd47d7f40f99ff84852c3458576225c8b8e9a064e2282a75874ace7b48c228c6a69543fb             1035 main/binary-amd64/Packages.gz
+ 9a349570b842e77a992ffbfba6a303197c0a6a5945860857df619b9750e56f660ae098871431c3db99d94895a954984a18f5d7deb361714c1f6e201d36a1d74d             1562 main/binary-amd64/Packages
+ bb07b810e798182f4b2451c5bbe538662e3f9a226f19dd62c47808d6ed710f05b978f38cc31936ed5b122caf30d5802185c598719fac76356e711fd940f61be2              753 main/binary-amd64/Packages.gz

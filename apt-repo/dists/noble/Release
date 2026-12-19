@@ -4,17 +4,17 @@ Suite: noble
 Codename: noble
 Architectures: amd64
 Components: main
-Description: Linda packages via GitHub LFS
-Date: Sat, 19 Dec 2026 21:38:06 GMT
+Description: Linda packages
+Date: Sat, 19 Dec 2026 23:07:03 GMT
 MD5Sum:
- 636f2a5f6c441034fab1131916685e9b             1907 main/binary-amd64/Packages
- c343b278253fe430e81ab070833683c7              923 main/binary-amd64/Packages.gz
+ 5f312ae280932a136ad38fb9b1a673c3             1593 main/binary-amd64/Packages
+ 38fc85431218fdfd8cbfc9d6abf50275              696 main/binary-amd64/Packages.gz
 SHA1:
- b94396898367e9dcd1cb28fe9dc86d79d3e654de             1907 main/binary-amd64/Packages
- da60c1fe87396906bb5eeb0147144995e4d68c99              923 main/binary-amd64/Packages.gz
+ 1c4e5fd665b72cdeeb356a548e62eb0721b91b6b             1593 main/binary-amd64/Packages
+ 58c570c4708722836c5ae1f669a3c393af3a7329              696 main/binary-amd64/Packages.gz
 SHA256:
- c8eedb3ceb4d335a5e7e4315c13f4742034f02362c51b1740c034c6366ece03d             1907 main/binary-amd64/Packages
- a944891cb337cc1c20790ae112a1187a2870dafe14b27260418af7c2641d6484              923 main/binary-amd64/Packages.gz
+ e7a44d4e9ad177deffa3970ef8a090650770336507d7ca79d3e599126e6e0f39             1593 main/binary-amd64/Packages
+ f5cd0be5114f6301a33d5d7b721155c65ca4b2fdf18546ffd1843e83c65fb8b5              696 main/binary-amd64/Packages.gz
 SHA512:
- 100389b607769ac02b26e5455fd57c781042a9807c7d0ce77f4f0f4222b735ab00e8dc2a9ecb5fe26bcea77ece427ca39a0d954e1c2fb53c56324f11d1fff615             1907 main/binary-amd64/Packages
- cd6df90574892310589e4e1076e5aacfa7d3895a21d03388479923fbbd007bf2507150e0e13bebd6bdd214ab404beba62fad573f07846e8b5cf5d0ff24bd9db3              923 main/binary-amd64/Packages.gz
+ cd32d32d47b94e3a8003a7695442df8511089c81fd6a513da45c13e642e1d252322991129a34ca058f100d03a5ca2805a452468743977212deb231a973bec58c             1593 main/binary-amd64/Packages
+ 56636bf770efb08ed580515b1bb7c7ec1893cd10f7f0b43953d95d9bf7b75bccadac761d7a6abd5e0447bc54c60f584eb132bea938a598fce5ead19278417cb6              696 main/binary-amd64/Packages.gz
