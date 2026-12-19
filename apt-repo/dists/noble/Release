@@ -1,0 +1,20 @@
+Origin: ohackercego
+Label: Linda
+Suite: noble
+Codename: noble
+Architectures: amd64
+Components: main
+Description: Linda + Aurora Social
+Date: Sat, 19 Dec 2026 20:29:31 GMT
+MD5Sum:
+ 636f2a5f6c441034fab1131916685e9b             1907 main/binary-amd64/Packages
+ 914e822c341952145bec6cb87d8def2f              923 main/binary-amd64/Packages.gz
+SHA1:
+ b94396898367e9dcd1cb28fe9dc86d79d3e654de             1907 main/binary-amd64/Packages
+ 49ef791b3681348ca1b547f7c787e46781d7e363              923 main/binary-amd64/Packages.gz
+SHA256:
+ c8eedb3ceb4d335a5e7e4315c13f4742034f02362c51b1740c034c6366ece03d             1907 main/binary-amd64/Packages
+ a7385d1eb3246ec48a8dabf9e207a9d82d4430e8cd31dd29a9770d00b2bca05a              923 main/binary-amd64/Packages.gz
+SHA512:
+ 100389b607769ac02b26e5455fd57c781042a9807c7d0ce77f4f0f4222b735ab00e8dc2a9ecb5fe26bcea77ece427ca39a0d954e1c2fb53c56324f11d1fff615             1907 main/binary-amd64/Packages
+ 916632411210b2be5b55ed5a7aeec56056cb441bb4a920333eae4040521910d1b5236a51732874ffab6732808b5fd6efb07c876c5a166160079ff7daef0335c4              923 main/binary-amd64/Packages.gz

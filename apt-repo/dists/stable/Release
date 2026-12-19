@@ -1,0 +1,28 @@
+Origin: ohackercego
+Label: Linda
+Suite: stable
+Codename: stable
+Architectures: amd64 arm64
+Components: main
+Description: Linda + Aurora Social
+Date: Sat, 19 Dec 2026 20:29:31 GMT
+MD5Sum:
+ c0b3f87fa4ce588ce23cd6b731cd1719             2296 main/binary-amd64/Packages
+ ef31f0537d009c471a24e9b637734837             1031 main/binary-amd64/Packages.gz
+ 8450bfd6553cc36fbc2970fbba2d5b27             1589 main/binary-arm64/Packages
+ 597563281941ed7ad0734d341126cc80              762 main/binary-arm64/Packages.gz
+SHA1:
+ e755b12393404fe8bb4e13eb05a753ec31e44143             2296 main/binary-amd64/Packages
+ 94f74c0686c105ebbc382e060415da7ec8150c67             1031 main/binary-amd64/Packages.gz
+ 7c5d53480883bc96806acf39c96382f2059cbdc6             1589 main/binary-arm64/Packages
+ c58a44f099424ffc042aa344a0667fb31c8569d2              762 main/binary-arm64/Packages.gz
+SHA256:
+ 3e1ebbdc0ef368f43c78f1c0d0322644d34361697b0fa6c4f0691cb0ca7369a4             2296 main/binary-amd64/Packages
+ 6b77e96a3fe2b621368efdbff55a6588527fbea359eb8f1121bf4500d41c422d             1031 main/binary-amd64/Packages.gz
+ ca598b708080045b814aa93ff04ddf58dbbeb29f32f3c0fc9806905a4cebc48c             1589 main/binary-arm64/Packages
+ d5a36cfd2d0c8e176a671254550c16a5710478f095d9396bcbc9e580640e62a6              762 main/binary-arm64/Packages.gz
+SHA512:
+ 936456a558a5cc591b34a371806be5f9cdb7f8b1efee5167d76fa2875e1f509fd889374a3031ed0c1822447994a5275652b55215302b2d0dfb683084af5f4628             2296 main/binary-amd64/Packages
+ 5eaddbaeaf1ae4da6b0588ca921b2af30377cba0285d5400999a1681f67e6486dc9d281f0592a7394bb7fe2697f1452412b8e09563c324076e5242cb5326219a             1031 main/binary-amd64/Packages.gz
+ 98fb955591a29c18a1cb6f1d5b2ff552379fcdab2f2a7583db03f1ec00218077e47e29d00e4242d605a0e0e49136daa1c5293db5cc3f91b28c4eb69607445f59             1589 main/binary-arm64/Packages
+ d961eef8f187a799cc675369902c6e435f58bd3aa048a0fe071341338dcd58650e95ae8dbbe9f7ebf51f21be6690e456e9d4ff77e8f0556ba56ef1faa13582b7              762 main/binary-arm64/Packages.gz

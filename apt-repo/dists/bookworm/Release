@@ -1,0 +1,20 @@
+Origin: ohackercego
+Label: Linda
+Suite: bookworm
+Codename: bookworm
+Architectures: amd64
+Components: main
+Description: Linda packages
+Date: Sat, 19 Dec 2026 21:06:11 GMT
+MD5Sum:
+ c3c2fec9e43432b64966f3f25e7e05bd             1267 main/binary-amd64/Packages
+ 57a3d03949d2573d59eac6ba701e5052              653 main/binary-amd64/Packages.gz
+SHA1:
+ 345ecb2025265c3d55761c0f460acd3a2eef61e7             1267 main/binary-amd64/Packages
+ 69852d9bcbc4af6e8ae15912799fd37dcd34b7a1              653 main/binary-amd64/Packages.gz
+SHA256:
+ e47a9469409c3dea5b729fe70524747819732c9d75262c74bf8eb194f58970a7             1267 main/binary-amd64/Packages
+ 3f5d343163828e71b920180bd52e982b62c3940bbb0172e75ea71495d8cf7c35              653 main/binary-amd64/Packages.gz
+SHA512:
+ 612c961ed6b54de7d23905c19846acd8c9940cea9eda25f68931c08078f185ce8f8f7a64d86a38fe1ed8429448d177b7e3635f2d916826c6a000b3d5b0579abb             1267 main/binary-amd64/Packages
+ 55a8b2b6f84347649a0b6d6ce8f24028fef05cc9db31151c74994055cf53a224a3d33d4de266e72fa983173b5a241bcdad046abdeb8b1c6cc63ff8a65eb126e2              653 main/binary-amd64/Packages.gz

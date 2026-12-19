@@ -1,0 +1,45 @@
+Package: linda
+Version: 2026.3.1+git20261219144656.0000000-1
+Architecture: amd64
+Maintainer: Linda contributors <https://github.com/getlinda/linda>
+Installed-Size: 196336
+Depends: linda-python (>= 4.3.2), liblouis-data, unicode-cldr-core, libespeak-ng1, espeak-ng-data, libicu74, libatspi2.0-0t64
+Section: accessibility
+Priority: optional
+Homepage: https://github.com/getlinda/linda
+Filename: pool/main/l/linda/noble_linda_amd64.deb
+Size: 29313464
+MD5sum: 88df2a264ce0d3b041ccba18102b7a0d
+SHA256: 8f59e1ec4a649acfff1a0452a71163c12a9ccd669bcaf43a39e3c5c36c06941b
+Description: Linux screen reader based on NVDA. Linda reads the Linux desktop with speech and braille.
+
+Package: linda-python
+Version: 4.3.2-1
+Architecture: amd64
+Maintainer: Linda contributors <https://github.com/getlinda/linda>
+Installed-Size: 956328
+Depends: libgirepository-2.0-0,gir1.2-glib-2.0,gir1.2-atspi-2.0,gir1.2-gtk-3.0, libsdl2-2.0-0, libxtst6, libnotify4, libpcre2-32-0, libwebpdemux2
+Section: accessibility
+Priority: optional
+Homepage: https://github.com/getlinda/linda
+Filename: pool/main/l/linda/noble_linda-python_amd64.deb
+Size: 190821486
+MD5sum: 3f138bd804ad501753d7968208037849
+SHA256: 187beae93678915a2dd695d821aae3a5c337863200b317851cadb9f8dda5f7ba
+Description: Private Python modules for the Linda screen reader (wxPython 4.3.2, detect-secrets)
+
+Package: aurora-social
+Version: 2026.12.18.0
+Architecture: amd64
+Maintainer: Juan Mathews Rebello Santos <contato@juanmathewsrebellosantos.com>
+Installed-Size: 803976
+Depends: speech-dispatcher, speech-dispatcher-espeak-ng
+Section: net
+Priority: optional
+Homepage: https://ohackercego.github.io/aurora-social/
+Filename: pool/main/l/linda/aurora-social_2026.12.18.0_amd64.deb
+Size: 199627496
+MD5sum: 8a97decb8863ff6d3a752d842377a8b3
+SHA256: 8734af28cbe969b8ec9de26795d2d4802b0663bdbde334b96328566019660eaf
+Description: Cliente de conversa multiprovedor acessível para Linux
+

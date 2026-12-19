@@ -1,0 +1,20 @@
+Origin: ohackercego
+Label: Linda
+Suite: resolute
+Codename: resolute
+Architectures: amd64
+Components: main
+Description: Linda + Aurora Social
+Date: Sat, 19 Dec 2026 20:29:31 GMT
+MD5Sum:
+ 508bda9b4c1127da4b4ef985d7921c74             2235 main/binary-amd64/Packages
+ e4354a6820a27bb3e9f9bb271fa209fa             1035 main/binary-amd64/Packages.gz
+SHA1:
+ 7671316084823fb931b765d7d45ac92cf5da31d6             2235 main/binary-amd64/Packages
+ e60f8b8c3b660076eaa95463929c1a4a4dc92c76             1035 main/binary-amd64/Packages.gz
+SHA256:
+ f8dd215c815a213adab55dad012e370c3de8f9c8299ccc3d168e6f8f7f22d071             2235 main/binary-amd64/Packages
+ 32a3a90b33d2924813284af29811af93316e14c56655430b7a41ce5e0d18637a             1035 main/binary-amd64/Packages.gz
+SHA512:
+ 59b8ab5891ee8f0dfec9b65481a6b8c2338e05ba957e75df35fce4b46e2b19603f86b994343d3f0f33cddcdaa9d0de02be39fe1238076dd12c6360177fce43e8             2235 main/binary-amd64/Packages
+ 1c730c1374c1f4070c0ee7828b41f132214809414e24a54aa409fb7a11f585f925409435f791d8b19254d07d74b446840539bb40e9b8ce51cbf991023eeb276e             1035 main/binary-amd64/Packages.gz
