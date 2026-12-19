@@ -7,7 +7,7 @@ Depends: python3 (>= 3.13), python3-configobj, python3-cryptography, python3-cff
 Section: accessibility
 Priority: optional
 Homepage: https://github.com/getlinda/linda
-Filename: https://media.githubusercontent.com/media/ohackercego/linda-apt/main/apt-repo/pool/main/l/linda/resolute_linda_amd64.deb
+Filename: pool/main/l/linda/resolute_linda_amd64.deb
 Size: 29430068
 MD5sum: 376300872c974eab9cf54b1b93067bae
 SHA256: 6a3ed19692fbd971b38ad50f7f0bcedefa50ae798b3013f1a80aa9a9325fa7b0
@@ -22,7 +22,7 @@ Depends: python3 (>= 3.13),python3-numpy,python3-pil,python3-six, python3-xkbcom
 Section: accessibility
 Priority: optional
 Homepage: https://github.com/getlinda/linda
-Filename: https://media.githubusercontent.com/media/ohackercego/linda-apt/main/apt-repo/pool/main/l/linda/resolute_linda-python_amd64.deb
+Filename: pool/main/l/linda/resolute_linda-python_amd64.deb
 Size: 91924116
 MD5sum: b2a7c5f77a7572641b90de441403df54
 SHA256: f5b47fb130cc3fa8aacea980a97013f60a7ff879edd1aa117c4fca2b74f431bf
@@ -37,7 +37,7 @@ Depends: speech-dispatcher, speech-dispatcher-espeak-ng
 Section: net
 Priority: optional
 Homepage: https://ohackercego.github.io/aurora-social/
-Filename: https://media.githubusercontent.com/media/ohackercego/linda-apt/main/apt-repo/pool/main/l/linda/aurora-social_2026.12.18.0_amd64.deb
+Filename: pool/main/l/linda/aurora-social_2026.12.18.0_amd64.deb
 Size: 199627496
 MD5sum: 8a97decb8863ff6d3a752d842377a8b3
 SHA256: 8734af28cbe969b8ec9de26795d2d4802b0663bdbde334b96328566019660eaf

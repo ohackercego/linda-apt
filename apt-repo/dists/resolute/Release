@@ -5,16 +5,16 @@ Codename: resolute
 Architectures: amd64
 Components: main
 Description: Linda packages via GitHub LFS
-Date: Sat, 19 Dec 2026 21:36:30 GMT
+Date: Sat, 19 Dec 2026 21:38:06 GMT
 MD5Sum:
- 50a5d49d26c2d70ee24b8ff150603c1e             2469 main/binary-amd64/Packages
- fd28a8ef312786feb5a1e18fc52e1639             1069 main/binary-amd64/Packages.gz
+ 508bda9b4c1127da4b4ef985d7921c74             2235 main/binary-amd64/Packages
+ 473c9d2872a63cf8426037f700a993ae             1035 main/binary-amd64/Packages.gz
 SHA1:
- 76aae352601fc02e35754b0cd814463d5c8aac2e             2469 main/binary-amd64/Packages
- 1e7175eacebd1bddae2dab0b9d6177a9769552c6             1069 main/binary-amd64/Packages.gz
+ 7671316084823fb931b765d7d45ac92cf5da31d6             2235 main/binary-amd64/Packages
+ a71e7ee7437d8ba5f5768797351b6f53000210eb             1035 main/binary-amd64/Packages.gz
 SHA256:
- 49b5010e973c449cfceccb0dfd1bb90f0e5e52ced0dcf39082dcd0a10478db37             2469 main/binary-amd64/Packages
- 5dc64d0afab4f5da813fcf4dca2c62fb45babd8126ac33cb7c3d075a3cfd098f             1069 main/binary-amd64/Packages.gz
+ f8dd215c815a213adab55dad012e370c3de8f9c8299ccc3d168e6f8f7f22d071             2235 main/binary-amd64/Packages
+ 6450253eabc4cd64b33259948645855ade5bb2f89a4f016f2b0c7eb49068e6da             1035 main/binary-amd64/Packages.gz
 SHA512:
- aa5d52b63da23ecbb4199438192144933a526d25b39662f79597cac657eaacdc480a86aa43d2c6e0303edeff1205d9e60b60b40dbee65c2a41f566d026125b53             2469 main/binary-amd64/Packages
- 9b769b4ad98b4c8abd20eea67d845aa660edeaaed87a18393de6df51946d1c0277ccb9f2d9a09d64a1648a62a90d396134420f634d1d00389fc351c9feec42d4             1069 main/binary-amd64/Packages.gz
+ 59b8ab5891ee8f0dfec9b65481a6b8c2338e05ba957e75df35fce4b46e2b19603f86b994343d3f0f33cddcdaa9d0de02be39fe1238076dd12c6360177fce43e8             2235 main/binary-amd64/Packages
+ 24fd889aa0efbc7a24afc51ae0cdf14345d3a28435fda28c772e3f01fd47d7f40f99ff84852c3458576225c8b8e9a064e2282a75874ace7b48c228c6a69543fb             1035 main/binary-amd64/Packages.gz

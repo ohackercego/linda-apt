@@ -5,16 +5,16 @@ Codename: bookworm
 Architectures: amd64
 Components: main
 Description: Linda packages via GitHub LFS
-Date: Sat, 19 Dec 2026 21:36:30 GMT
+Date: Sat, 19 Dec 2026 21:38:06 GMT
 MD5Sum:
- 6d854bd2ac2b3f3653fdecc69e3d6d80             1423 main/binary-amd64/Packages
- 09423c7e1134732f1a1b74b8aca7ccde              688 main/binary-amd64/Packages.gz
+ c3c2fec9e43432b64966f3f25e7e05bd             1267 main/binary-amd64/Packages
+ 49a2682f5088207f16bb30caad00ff92              653 main/binary-amd64/Packages.gz
 SHA1:
- 20a6ed82c7c388a4c81bad438210371fa7659c93             1423 main/binary-amd64/Packages
- 7c8d740c3c99a7c8b95d8b6f53dc525c85a07391              688 main/binary-amd64/Packages.gz
+ 345ecb2025265c3d55761c0f460acd3a2eef61e7             1267 main/binary-amd64/Packages
+ 22691527a358b27700a4e9af730f8eb2f5235a79              653 main/binary-amd64/Packages.gz
 SHA256:
- caab963bbf2e3b10bd678c7ea9aea92ec47b6cd665c365a60ca5f1be97d64b0d             1423 main/binary-amd64/Packages
- 53ed98e887ca477ee5f9099435390a4a4e690343d733debfea00be6bd5a5bbf3              688 main/binary-amd64/Packages.gz
+ e47a9469409c3dea5b729fe70524747819732c9d75262c74bf8eb194f58970a7             1267 main/binary-amd64/Packages
+ c952b63547820f1dab9dfecd5318dc67783962f6a92c0c47ade213ef3d3193ab              653 main/binary-amd64/Packages.gz
 SHA512:
- c12f1faa7100f60954c47d786d4c5fb5ddc3f8386d0d011c10d3b9103d85143b7d3090abbc17b95b59d52cebc1557a2087be8aa80819ee043c1b87f1050f7ba6             1423 main/binary-amd64/Packages
- afd29912206b9ed76c4511ddb18965c34c403f8af071fed87e4e88923945746e40eb51f81a350a8046c7600927b7545974c3b65d18f68375fe531ce9613aea1a              688 main/binary-amd64/Packages.gz
+ 612c961ed6b54de7d23905c19846acd8c9940cea9eda25f68931c08078f185ce8f8f7a64d86a38fe1ed8429448d177b7e3635f2d916826c6a000b3d5b0579abb             1267 main/binary-amd64/Packages
+ cc1335f980ed6cdde6c90b00809e1d5c7cb82eeaf7c2f7c80ac6ee8185d94f1425cba5c3104af19ebfa2c16d14d91e43993a042c09df09b80f26e903f0ab7ede              653 main/binary-amd64/Packages.gz
