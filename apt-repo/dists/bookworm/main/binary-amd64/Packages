@@ -3,13 +3,13 @@ Version: 4.3.2-1
 Architecture: amd64
 Maintainer: Linda contributors <https://github.com/getlinda/linda>
 Installed-Size: 1
-Depends: libgirepository-2.0-0, gir1.2-glib-2.0, gir1.2-atspi-2.0, gir1.2-gtk-3.0, libsdl2-2.0-0, libxtst6, libnotify4, libpcre2-32-0, libwebpdemux2, python3-xkbcommon
+Depends: libgirepository-2.0-0, gir1.2-glib-2.0, gir1.2-atspi-2.0, gir1.2-gtk-3.0, libsdl2-2.0-0, libxtst6, libnotify4, libpcre2-32-0, libwebpdemux2
 Section: accessibility
 Priority: optional
 Filename: pool/main/l/linda/bookworm_linda-python-runtime.deb
-Size: 88904560
-MD5sum: 552ee1f081797a000ce4f3dd5d0c7e95
-SHA256: 48fbff56e4931deb28f77781c5df86c148850c6f47e1824735d5853f5fc40b88
+Size: 88907652
+MD5sum: 0aabc340488295491169dd76a5375902
+SHA256: 40ca6f1cb6b5228b7a627437885a164e7bb8bf99b618f3d54ad7087f635f0535
 Description: Private Python modules for Linda (runtime)
 
 Package: linda-python-wx
@@ -17,13 +17,13 @@ Version: 4.3.2-1
 Architecture: amd64
 Maintainer: Linda contributors <https://github.com/getlinda/linda>
 Installed-Size: 1
-Depends: libgirepository-2.0-0, gir1.2-glib-2.0, gir1.2-atspi-2.0, gir1.2-gtk-3.0, libsdl2-2.0-0, libxtst6, libnotify4, libpcre2-32-0, libwebpdemux2, python3-xkbcommon
+Depends: libgirepository-2.0-0, gir1.2-glib-2.0, gir1.2-atspi-2.0, gir1.2-gtk-3.0, libsdl2-2.0-0, libxtst6, libnotify4, libpcre2-32-0, libwebpdemux2
 Section: accessibility
 Priority: optional
 Filename: pool/main/l/linda/bookworm_linda-python-wx.deb
-Size: 85426820
-MD5sum: e11639c6cc292cc0be52914a9469343e
-SHA256: 5888b1692db816487001b6c57c5a00a503f09649441383238fa42e53ab392f35
+Size: 85427692
+MD5sum: c55a7bf33397d7d65c47433c2913375d
+SHA256: 301e15a5455ff36a9e3e42eaeacc0c7f51a68cef9215cc6fb38bac5df1d46569
 Description: Private Python modules for Linda (wx)
 
 Package: linda
