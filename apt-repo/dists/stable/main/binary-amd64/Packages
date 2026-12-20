@@ -3,14 +3,14 @@ Version: 4.3.2-1
 Architecture: amd64
 Maintainer: Linda contributors <https://github.com/getlinda/linda>
 Installed-Size: 422392
-Depends: python3 (>= 3.13),python3-numpy,python3-pil,python3-six
+Depends: python3 (>= 3.13), python3-numpy, python3-pil, python3-six, libnotify4, libxtst6, libsdl2-2.0-0, libpcre2-32-0, libwebpdemux2
 Section: accessibility
 Priority: optional
 Homepage: https://github.com/getlinda/linda
 Filename: pool/main/l/linda/stable_linda-python.deb
-Size: 82646712
-MD5sum: 6a555a3b550c44199307f08b7ad47558
-SHA256: 61410630a8b8106a1218d6ff2ce17a81ac00a4cb54cb1e3aae7265d01802783a
+Size: 82651328
+MD5sum: d839d69fcad4a9bb522391504af52f56
+SHA256: 523cfb336b1052ad9b367c58bea6c53950866ce3c0791c4009c403f41935129b
 Description: Private Python modules for the Linda screen reader (wxPython 4.3.2, detect-secrets)
 
 Package: linda
