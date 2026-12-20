@@ -34,7 +34,7 @@ Section: accessibility
 Priority: optional
 Homepage: https://github.com/getlinda/linda
 Filename: pool/main/l/linda/jammy_linda.deb
-Size: 29313464
-MD5sum: 88df2a264ce0d3b041ccba18102b7a0d
-SHA256: 8f59e1ec4a649acfff1a0452a71163c12a9ccd669bcaf43a39e3c5c36c06941b
+Size: 28142768
+MD5sum: 346ce9e9c93b203fdde8c11c14de8296
+SHA256: d1d93db4290d094bc9788cf4d23dd293dccdc19f17c280991fd9af0f1ff36e99
 Description: Linux screen reader based on NVDA. Linda reads the Linux desktop with speech and braille.

@@ -5,16 +5,16 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Linda packages
-Date: Sun, 20 Dec 2026 00:15:23 GMT
+Date: Sun, 20 Dec 2026 00:23:40 GMT
 MD5Sum:
  61bd938bf6e9fa3c44eaa356d00e484b             1557 main/binary-amd64/Packages
- d79d61d0f3f5f4340cda204aeb2c60a1              749 main/binary-amd64/Packages.gz
+ 78ff58d2efa4c9730f63a21dc8222d78              749 main/binary-amd64/Packages.gz
 SHA1:
  e12ed2f74bb355a28d5db4f2233b598331aeff04             1557 main/binary-amd64/Packages
- e8a97977572d03866bcf71fac81774fa2bbde768              749 main/binary-amd64/Packages.gz
+ 636ec45e68ddc3f71af41b5c93a8adba43cea7e8              749 main/binary-amd64/Packages.gz
 SHA256:
  9b25314c08876db6db6a072d5c43936a247d2d693b0dd2391bb858b0634ba85a             1557 main/binary-amd64/Packages
- f8db2a55517f85713f7df47e985a294baeec9bd0294ec5cc8e548ba4ff06db94              749 main/binary-amd64/Packages.gz
+ 80d470652aef2deebe430513e4236a63f32434001ef6f467c40b18ac3a40d576              749 main/binary-amd64/Packages.gz
 SHA512:
  7ab4082eb2af1e5c607647f31c3f6c44c2d16f1b1c8e63d7fcedbd57b7792c408c5e38b86a2f31c9159a05e0dd3f0ae7cb7761eaec5b0eb93d4e42b0d27acdba             1557 main/binary-amd64/Packages
- 7191a08e02ac20f0972065b9ee826c10692b3fad4b6295828bddb1325985c80a7e1f5403c26fdd96b0f9090524afc40fb18545603c3dbeec0c047fa433954d1e              749 main/binary-amd64/Packages.gz
+ cc134e875be7791b47fb2fbeae1f912a26bc734a07644318b68c962f5da11b9e2d5102ecacdd5b2fdb3a7acfcea0940996ee771a0be4d8a162c9953cc394a926              749 main/binary-amd64/Packages.gz

@@ -34,7 +34,7 @@ Section: accessibility
 Priority: optional
 Homepage: https://github.com/getlinda/linda
 Filename: pool/main/l/linda/bookworm_linda.deb
-Size: 28115772
-MD5sum: 293ed9ca519a46daab261ec9639bdda6
-SHA256: a17d6217ee5457247d999c2d947d3281e731b25c858ac99dd14b81d2de56f4fe
+Size: 28114372
+MD5sum: 1eaf380f466ec53a83f56932231c6add
+SHA256: 04bfe2e56bae9ea4ddbca265b115ddab36448c521c35daf9391c62b8fb14b9fe
 Description: Linux screen reader based on NVDA. Linda reads the Linux desktop with speech and braille.

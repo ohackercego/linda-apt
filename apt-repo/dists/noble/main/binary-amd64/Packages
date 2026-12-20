@@ -34,7 +34,7 @@ Section: accessibility
 Priority: optional
 Homepage: https://github.com/getlinda/linda
 Filename: pool/main/l/linda/noble_linda.deb
-Size: 29313464
-MD5sum: 88df2a264ce0d3b041ccba18102b7a0d
-SHA256: 8f59e1ec4a649acfff1a0452a71163c12a9ccd669bcaf43a39e3c5c36c06941b
+Size: 28147248
+MD5sum: 5e8205d01292e113882eb393181ef298
+SHA256: 8a90bee9ef03b99f30643f60ba580812805cce924eabe5d65986e447e7b59405
 Description: Linux screen reader based on NVDA. Linda reads the Linux desktop with speech and braille.

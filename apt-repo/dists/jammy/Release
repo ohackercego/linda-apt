@@ -5,16 +5,16 @@ Codename: jammy
 Architectures: amd64
 Components: main
 Description: Linda packages
-Date: Sun, 20 Dec 2026 00:15:29 GMT
+Date: Sun, 20 Dec 2026 00:23:44 GMT
 MD5Sum:
- 10236c5a163be088899ffea8d95314f6             1558 main/binary-amd64/Packages
- 38ed3a2b4a60a8a0e625d1312b8f123b              692 main/binary-amd64/Packages.gz
+ 89477b17add28af48df4c1e23580fdd1             1558 main/binary-amd64/Packages
+ c608249b72e512e582874996dd43d87a              688 main/binary-amd64/Packages.gz
 SHA1:
- 2fde76ce38f34a2f810a4d641027529d98739c4e             1558 main/binary-amd64/Packages
- d7a61d14f80758bc1ebf6a4899cb29880391085e              692 main/binary-amd64/Packages.gz
+ 20932cb6b21e93f29a25c25f7fd6a7798a74abfb             1558 main/binary-amd64/Packages
+ 0b7f2874ce0ee75d10e52830135f1188e3e5d563              688 main/binary-amd64/Packages.gz
 SHA256:
- ad2ae01a38f2dfd69c5ea72404afc52df1f7db647d6b14844e566c15dd420d57             1558 main/binary-amd64/Packages
- dbd43f96909122614524a8285335a3f14926e3f5b102dc9d9dc95d4c48a178a1              692 main/binary-amd64/Packages.gz
+ e64fa2acb398fd1d8339cf454612309d9dd8a6076158150fbd5a2a7fc7413f18             1558 main/binary-amd64/Packages
+ f6a4e8f4603b43df7258f985b22a4fce00e701295aebda4e2e6d555f8cc0e9c2              688 main/binary-amd64/Packages.gz
 SHA512:
- 617596581e7443e9e7cb8491e1b8afcb867f1ca074f6c7448ce60beffac9024cc914a42917c4fad443552a709ff0230985bf929e5f7324964bff86bdb4d3c5be             1558 main/binary-amd64/Packages
- a8321f1b03c2cc92ab2b0a5e0bea68210b2f458aae965be89fa8e0c9da4c02fce79a08326143852adea198a1e7b60a6a1be1a7c67b42b143ae7d81e0afb17dd1              692 main/binary-amd64/Packages.gz
+ 34a66263ec19707f35d7f7c22f2823ef186151b044ebdf8c0adffe5b8a9fa5f6a70a978541a419418b43dc70fc91d5fe29c18c5cc77cd0681f2c67cec612f7b6             1558 main/binary-amd64/Packages
+ 95335ebbdaaa06ece9e98e03c6dc90a9b5989b14d05580be1614cb44e32cbc76a325f509dbe1dda5a2175de105d5060e4590c881503b1fd6d00881d8f1704721              688 main/binary-amd64/Packages.gz
