@@ -3,10 +3,8 @@ Version: 4.3.2-1
 Architecture: amd64
 Maintainer: Linda contributors <https://github.com/getlinda/linda>
 Installed-Size: 1
-Depends
 Section: accessibility
 Priority: optional
-Homepage
 Filename: pool/main/l/linda/bookworm_linda-python-runtime.deb
 Size: 88617768
 MD5sum: 1bc7b4fda9a78aa766dc42ecf89a0adc
@@ -18,10 +16,8 @@ Version: 4.3.2-1
 Architecture: amd64
 Maintainer: Linda contributors <https://github.com/getlinda/linda>
 Installed-Size: 1
-Depends
 Section: accessibility
 Priority: optional
-Homepage
 Filename: pool/main/l/linda/bookworm_linda-python-wx.deb
 Size: 85413184
 MD5sum: 4e6dace1b24d08c7d7c109ed8d3a7170

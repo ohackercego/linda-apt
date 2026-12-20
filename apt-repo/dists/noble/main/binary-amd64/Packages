@@ -3,10 +3,8 @@ Version: 4.3.2-1
 Architecture: amd64
 Maintainer: Linda contributors <https://github.com/getlinda/linda>
 Installed-Size: 1
-Depends
 Section: accessibility
 Priority: optional
-Homepage
 Filename: pool/main/l/linda/noble_linda-python-runtime.deb
 Size: 88793380
 MD5sum: a4b6d375ddf3101011c9f4c6690e6a8e
@@ -18,10 +16,8 @@ Version: 4.3.2-1
 Architecture: amd64
 Maintainer: Linda contributors <https://github.com/getlinda/linda>
 Installed-Size: 1
-Depends
 Section: accessibility
 Priority: optional
-Homepage
 Filename: pool/main/l/linda/noble_linda-python-wx.deb
 Size: 85496032
 MD5sum: e94eebbdb4a036a55d101930c312a03e
