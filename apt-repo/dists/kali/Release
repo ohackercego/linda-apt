@@ -5,16 +5,16 @@ Codename: kali
 Architectures: amd64
 Components: main
 Description: Linda packages
-Date: Sun, 20 Dec 2026 00:10:05 GMT
+Date: Sun, 20 Dec 2026 00:15:24 GMT
 MD5Sum:
  b8c9e9c3e975e7cb5a059bd0c431fb5c             1553 main/binary-amd64/Packages
- 9e1033769924acd02a78f2af6f1e92e9              750 main/binary-amd64/Packages.gz
+ 3a3983947f5ce3b5f7fed0b1251a6ca0              750 main/binary-amd64/Packages.gz
 SHA1:
  ed7a449b1fcdaba6cbb886359cd056d34d6d8baa             1553 main/binary-amd64/Packages
- 1388e08f1c99d94b6f0eb0f01717c49bd7291edb              750 main/binary-amd64/Packages.gz
+ 20982ebaaf5365406828df37e1aa3d200920d55e              750 main/binary-amd64/Packages.gz
 SHA256:
  d05fdcf5ac99053d89780e6d0b72267c61f4823564161b419a20c3260db16af5             1553 main/binary-amd64/Packages
- 97697bccf6d5aef6b70b78f071b28a89a0059491c33a34a4925d6b24fdd504c4              750 main/binary-amd64/Packages.gz
+ 513440a17d27f9a146c5b8eb8b3a92482ec9fe78f5c0b9520f3839668fd7aff2              750 main/binary-amd64/Packages.gz
 SHA512:
  9914a02b71a7b84251cd1bed5a8b6661645a278f3852722608bbf5b8b6230ab10199dc0d1f428e73f16703b94b1e65f93c4db9170428f5e0f1a78a4bbf9c7a18             1553 main/binary-amd64/Packages
- 6481b163cbb4b9f380f831d337cba95381113e7d8788d26402c0822b12af3be6f152d245776f0275be65fbd00acc6b511afb481eed89efd12115f0589757d487              750 main/binary-amd64/Packages.gz
+ 8e185a4f3fe367093f78f1a3ecff5484509a73eeed1ee487ad5f8bcb7757c3229bbd3d9828439288667e2e5469c5a869f080ade69549cc2e6aa2663f2a64d6eb              750 main/binary-amd64/Packages.gz
