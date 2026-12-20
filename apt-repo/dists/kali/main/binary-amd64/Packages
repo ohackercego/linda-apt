@@ -18,12 +18,12 @@ Version: 4.3.2-1
 Architecture: amd64
 Maintainer: Linda contributors <https://github.com/getlinda/linda>
 Installed-Size: 453104
-Depends: python3 (>= 3.13),python3-numpy,python3-pil,python3-six
+Depends: python3 (>= 3.13), python3-numpy, python3-pil, python3-six, libnotify4, libxtst6, libsdl2-2.0-0, libpcre2-32-0, libwebpdemux2
 Section: accessibility
 Priority: optional
 Homepage: https://github.com/getlinda/linda
 Filename: pool/main/l/linda/kali_linda-python.deb
-Size: 87698408
-MD5sum: 6d1385383298d5fcf452fdf980875096
-SHA256: 9ceb2302001025e37965e9402ccc408a90fb3b847a2e90b7fb7910712722145b
+Size: 87701520
+MD5sum: 2bc44ceee3558d2d705b375815290724
+SHA256: 32a02dd333926cc0886db0a35cac6d521810faad15ef351faa8a6baa85139b1f
 Description: Private Python modules for the Linda screen reader (wxPython 4.3.2, detect-secrets)
