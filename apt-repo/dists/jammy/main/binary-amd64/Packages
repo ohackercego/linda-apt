@@ -3,12 +3,13 @@ Version: 4.3.2-1
 Architecture: amd64
 Maintainer: Linda contributors <https://github.com/getlinda/linda>
 Installed-Size: 1
+Depends: libgirepository-2.0-0, gir1.2-glib-2.0, gir1.2-atspi-2.0, gir1.2-gtk-3.0, libsdl2-2.0-0, libxtst6, libnotify4, libpcre2-32-0, libwebpdemux2, python3-xkbcommon
 Section: accessibility
 Priority: optional
 Filename: pool/main/l/linda/jammy_linda-python-runtime.deb
-Size: 88806592
-MD5sum: 194ea766df6cff608f46196024e1e94c
-SHA256: e05a250d7ec2c0b4662cf41ed1aee63ef56690166ec96ff415caf6d89276e46a
+Size: 89097888
+MD5sum: c053f64d4cec937281c2936ebdc10fee
+SHA256: 06206938bf93f2085f1ba3e70562da2e382c4c0ad57ec799341dcc27a5bbbcb7
 Description: Private Python modules for Linda (runtime)
 
 Package: linda-python-wx
@@ -16,12 +17,13 @@ Version: 4.3.2-1
 Architecture: amd64
 Maintainer: Linda contributors <https://github.com/getlinda/linda>
 Installed-Size: 1
+Depends: libgirepository-2.0-0, gir1.2-glib-2.0, gir1.2-atspi-2.0, gir1.2-gtk-3.0, libsdl2-2.0-0, libxtst6, libnotify4, libpcre2-32-0, libwebpdemux2, python3-xkbcommon
 Section: accessibility
 Priority: optional
 Filename: pool/main/l/linda/jammy_linda-python-wx.deb
-Size: 85495972
-MD5sum: 4da470d2a6b5f244ae3b764fd5469dd2
-SHA256: fb96b2cba330ac1f40eae58cc237559822a7bceb224e147be54b1725b7dde309
+Size: 85510196
+MD5sum: 86f41e7ab4c981cf00ca763f8de8cc09
+SHA256: 61827d4ca0265eac97bbfef5ddb3a252da008bd990033ca7cf11b88dc77dfca3
 Description: Private Python modules for Linda (wx)
 
 Package: linda
