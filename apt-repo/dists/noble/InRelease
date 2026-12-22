@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: ohackercego
+Label: Linda
+Suite: noble
+Codename: noble
+Architectures: amd64
+Components: main
+Description: Linda packages
+Date: Tue, 22 Dec 2026 13:03:03 GMT
+MD5Sum:
+ 9b69dea574ccbe3cb25f4a8cf45498f8             3320 main/binary-amd64/Packages
+ 67f48372faeb47fe9d9fa633b49147a8             1503 main/binary-amd64/Packages.gz
+SHA1:
+ b2a895901982417c4543c98348a2eca060df37b4             3320 main/binary-amd64/Packages
+ a44cb728ca00958b025085d7758d562a3f15ba45             1503 main/binary-amd64/Packages.gz
+SHA256:
+ 54873e53a92abe5f95641c95530435fa121fb9d3fa7e6b768fb5d2da3a4a9ac7             3320 main/binary-amd64/Packages
+ 7887ad911cd4ff58bd53e36ab506c7b986a8766f5a7e3be725f694937148abb8             1503 main/binary-amd64/Packages.gz
+SHA512:
+ b1be89efcdad832a42052e48ec2bbe823d6db99fd8177ae6343709387707b06b984db714e1fce474f979739f49300738222be1f682b752f887721c93d1d52c4c             3320 main/binary-amd64/Packages
+ e9daa532d6f12512d2fc0583db4ff50f758195332b96afd6d20ab4035181dad71c33d1092474300dd9063132aaffc62b0dbfd838a7b499f82f2012044959d778             1503 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRg0ZPBRjQ/d+S07uikpbJaWOEMogUCayp1CgAKCRCkpbJaWOEM
+on1pAP9cVx75x9hCQrWIubRHEJ7FabcRhZYf97pNjzIAsouPkAD/YOeZYOqaaibx
+zSpQJbhzRYVkdeiKIZJ1TsuRh5WNswA=
+=CM/g
+-----END PGP SIGNATURE-----

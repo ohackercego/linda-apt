@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: ohackercego
+Label: Linda
+Suite: resolute
+Codename: resolute
+Architectures: amd64
+Components: main
+Description: Linda packages
+Date: Tue, 22 Dec 2026 13:03:03 GMT
+MD5Sum:
+ d42eb8053531d45dac7193e4bbcd71e5             3290 main/binary-amd64/Packages
+ a6a7b67ae76a385db3bc977f05550816             1495 main/binary-amd64/Packages.gz
+SHA1:
+ 333674ce9489549136b2688f2729647f0d3aa04a             3290 main/binary-amd64/Packages
+ 926d76f95a739b4ad60b28439d2866edcbb79598             1495 main/binary-amd64/Packages.gz
+SHA256:
+ 799c907ef85f88216a42ba965f97df3d3bcaac1fc84497633b1c8a292c433afb             3290 main/binary-amd64/Packages
+ 0a68df8be433639ab2a230d6d72eccbd15389afac2476315f028a4e10a5bcbd3             1495 main/binary-amd64/Packages.gz
+SHA512:
+ 45a65e6b50a2660c8ff4f3b58b0ec208ab78c7f3b4fb2399434ea11827ac871b8955496a7ec01fa8a0edc05a1035d51f16d9ec9ce174f69f0a10d0965fc2c017             3290 main/binary-amd64/Packages
+ 5f8f30924114ed8837f385ef6a940063803b9abbce394fafc06b86b3bb17d377d4a7ca399833f142b2c448996362b446d6ec2812fc60523293bdc61a06faf905             1495 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRg0ZPBRjQ/d+S07uikpbJaWOEMogUCayp1CgAKCRCkpbJaWOEM
+osdEAQC5MN5gr6hccrDl1LbUWiVQiQCSPcDd7sx7ClN4iDTCsAD/aO6+vjOjoODw
+iVJ9cUU5GHTN9c7ETxXkuzxfVgU7VAI=
+=HDxL
+-----END PGP SIGNATURE-----

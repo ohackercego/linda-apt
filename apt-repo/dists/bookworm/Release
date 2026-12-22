@@ -5,16 +5,16 @@ Codename: bookworm
 Architectures: amd64
 Components: main
 Description: Linda packages
-Date: Sun, 20 Dec 2026 01:48:58 GMT
+Date: Tue, 22 Dec 2026 13:03:05 GMT
 MD5Sum:
- 59f94a65ea2dbd115e8b76c7f4c4bae3             1865 main/binary-amd64/Packages
- 68e45ba908bdf238fd551a5d39ecddb8              767 main/binary-amd64/Packages.gz
+ a6569cbe64afa35e2f94873c0935562a             3496 main/binary-amd64/Packages
+ ac5cb2cd42bffe12287d32ddb46daa72             1581 main/binary-amd64/Packages.gz
 SHA1:
- 901488f0c8000e0d674fbbc9216fd8b625083dc9             1865 main/binary-amd64/Packages
- a6e07ac2c50a5798a295d38a29574df4e623ae5f              767 main/binary-amd64/Packages.gz
+ c31dd3fd89a6598fbe979f19b27df6d4a17c7358             3496 main/binary-amd64/Packages
+ eeab136290e0f7a8686270f4719e8eddf0f99d8c             1581 main/binary-amd64/Packages.gz
 SHA256:
- 344cdda308a5416b7f7f78b8c728a7d738c03490821145723fa712b1e58761fb             1865 main/binary-amd64/Packages
- 750de235bd1411dfd4b6f09cd6781c69bc4b6fab98c32490ec61b988744ab35a              767 main/binary-amd64/Packages.gz
+ 512664cf5ab333bf5bd047dc27c7eebefa974a47127ed8b8acc3b3b5e9e48795             3496 main/binary-amd64/Packages
+ 86f51be10b284db3bb4b4e046c791a5ac4abb3a2f55913be346a7010aaf323b9             1581 main/binary-amd64/Packages.gz
 SHA512:
- 0da330be1861d98300b9f14d73101dbefe730012ab5ab0473be508702ee4ac9c074dad16f97b89731b8d2c5b69e74c53f68f77bd2da609109277b965b6bf48ef             1865 main/binary-amd64/Packages
- 6f4ab43fb7763e73ae10a1de7ea40c3f71c95b6b070923e8fc7e065becf50999c0a0234fe8329236857750b31560c20302b47a0d8972e735cd8dfc49faef5719              767 main/binary-amd64/Packages.gz
+ 53528e0e268c2e5c7a19c52974702a43ff34d230a4c57f1b2b38d2f24f1c1e075eac399412c8d23a998c60a3b5cc67b3635d354f516a96108a2ba1d51c9fffb5             3496 main/binary-amd64/Packages
+ a072cf945f124f05130c1866f34eb352721242bf58e8e04c071b3c3ecdcccaed34903128d83a37a9f0fe90ef884f9704a2c04e1317c3f924c1e6a3e80a3a01c2             1581 main/binary-amd64/Packages.gz
