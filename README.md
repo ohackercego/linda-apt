@@ -7,11 +7,11 @@ privado), construídos em Debian 13 pelo workflow
 ## Instalar
 
 ```sh
-sudo apt install ca-certificates
-echo "deb [trusted=yes] https://ohackercego.github.io/linda-apt ./" | sudo tee /etc/apt/sources.list.d/linda.list
-sudo apt update
-sudo apt install linda
+curl -fsSL https://raw.githubusercontent.com/ohackercego/linda-apt/main/install.sh | sudo sh
 ```
+
+O instalador detecta a sua distribuição (Debian, Kali, Ubuntu) e configura o
+repositório APT, a chave e instala o Linda.
 
 Para sessões Wayland, instale também o `linda-keyd` (veja a seção "linda-keyd on
 other distributions" no readme do Linda).
